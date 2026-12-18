@@ -1,0 +1,6 @@
+com\example\bridge\BridgeApplication.class
+com\example\bridge\BridgeProperties$Kafka.class
+com\example\bridge\BridgeProperties.class
+com\example\bridge\BridgeConfiguration.class
+com\example\bridge\BridgeProperties$Rabbitmq.class
+com\example\bridge\KafkaToRabbitBridge.class
