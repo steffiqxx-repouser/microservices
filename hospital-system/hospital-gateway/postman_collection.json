@@ -1,0 +1,77 @@
+{
+  "info": {
+    "_postman_id": "c331c019-e82b-5eeb-bc3d-798401ca1f69",
+    "name": "Hospital Gateway",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create appointment through gateway",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "description": "Routes to the appointment service.",
+        "url": "{{baseUrl}}/api/appointments/createAppointment",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 2,\n  \"scheduledAt\": \"2026-12-20T10:30:00\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Get appointment through gateway",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Routes to the appointment service.",
+        "url": "{{baseUrl}}/api/appointments/{{appointmentId}}"
+      }
+    },
+    {
+      "name": "List patients through gateway",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Routes to the legacy hospital monolith.",
+        "url": "{{baseUrl}}/api/patients"
+      }
+    },
+    {
+      "name": "Get patient through gateway",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Routes to the legacy hospital monolith.",
+        "url": "{{baseUrl}}/api/patients/{{patientId}}"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8082",
+      "type": "string"
+    },
+    {
+      "key": "appointmentId",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "key": "patientId",
+      "value": "1",
+      "type": "string"
+    }
+  ]
+}

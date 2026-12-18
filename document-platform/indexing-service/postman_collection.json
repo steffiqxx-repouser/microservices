@@ -1,0 +1,58 @@
+{
+  "info": {
+    "_postman_id": "73249953-c759-5bd0-b6a4-fd112b2940e1",
+    "name": "Document Indexing Service",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get indexing status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns the indexing status for a document UUID.",
+        "url": "{{baseUrl}}/api/indexing/{{documentId}}"
+      }
+    },
+    {
+      "name": "Actuator health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Spring Boot Actuator health endpoint.",
+        "url": "{{baseUrl}}/actuator/health"
+      }
+    },
+    {
+      "name": "Actuator info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Spring Boot Actuator info endpoint.",
+        "url": "{{baseUrl}}/actuator/info"
+      }
+    },
+    {
+      "name": "Actuator metrics",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Spring Boot Actuator metrics endpoint.",
+        "url": "{{baseUrl}}/actuator/metrics"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8082",
+      "type": "string"
+    },
+    {
+      "key": "documentId",
+      "value": "00000000-0000-4000-8000-000000000001",
+      "type": "string"
+    }
+  ]
+}

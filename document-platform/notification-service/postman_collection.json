@@ -1,0 +1,10 @@
+{
+  "info": {
+    "_postman_id": "d27cb14f-2638-5bfb-b252-bccc94835ebb",
+    "name": "Document Notification Service",
+    "description": "No application HTTP routes are declared. This service is configured as a Kafka consumer.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [],
+  "variable": []
+}

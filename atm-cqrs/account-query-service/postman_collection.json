@@ -1,0 +1,31 @@
+{
+  "info": {
+    "_postman_id": "9ae8e955-0675-5780-90df-88acbabe0bfd",
+    "name": "ATM Account Query Service",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get account balance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Reads the account balance from the event-driven read model.",
+        "url": "{{baseUrl}}/api/accounts/{{accountId}}/balance"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8082",
+      "type": "string"
+    },
+    {
+      "key": "accountId",
+      "value": "1",
+      "type": "string"
+    }
+  ]
+}

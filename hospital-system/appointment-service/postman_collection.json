@@ -1,0 +1,54 @@
+{
+  "info": {
+    "_postman_id": "790e7c79-5dd7-5489-ae94-e6b0178aa0a9",
+    "name": "Hospital Appointment Service",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create appointment",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "description": "Creates an appointment.",
+        "url": "{{baseUrl}}/api/appointments/createAppointment",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patientId\": 1,\n  \"doctorId\": 2,\n  \"scheduledAt\": \"2026-12-20T10:30:00\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Get appointment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns an appointment by ID.",
+        "url": "{{baseUrl}}/api/appointments/{{appointmentId}}"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    },
+    {
+      "key": "appointmentId",
+      "value": "1",
+      "type": "string"
+    }
+  ]
+}

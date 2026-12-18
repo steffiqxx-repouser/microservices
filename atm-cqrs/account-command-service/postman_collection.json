@@ -1,0 +1,31 @@
+{
+  "info": {
+    "_postman_id": "570d8ce4-b2d8-57a5-86e9-461c26417129",
+    "name": "ATM Account Command Service",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Withdraw from account",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "description": "Accepts a withdrawal command. The service publishes the resulting account event.",
+        "url": "{{baseUrl}}/api/accounts/{{accountId}}/withdraw?amount=10.00"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    },
+    {
+      "key": "accountId",
+      "value": "1",
+      "type": "string"
+    }
+  ]
+}

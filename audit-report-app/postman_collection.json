@@ -1,0 +1,44 @@
+{
+  "info": {
+    "_postman_id": "238b2486-252e-5f42-9ba0-6e2161f8044a",
+    "name": "Audit Report App",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get application version",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Public JSON version information.",
+        "url": "{{baseUrl}}/api/version"
+      }
+    },
+    {
+      "name": "Open login page",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns the form-login page.",
+        "url": "{{baseUrl}}/login"
+      }
+    },
+    {
+      "name": "View reports",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns the reports page; requires an authenticated USER session.",
+        "url": "{{baseUrl}}/reports"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "info": {
+    "_postman_id": "53321da9-dc51-5ca0-9612-3b499720c2d1",
+    "name": "Document Service",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Submit document upload request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "description": "Registers a document by filename and returns its generated UUID.",
+        "url": "{{baseUrl}}/documents?filename=example.pdf"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}

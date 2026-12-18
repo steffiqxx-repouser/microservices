@@ -1,0 +1,10 @@
+{
+  "info": {
+    "_postman_id": "29fa6305-8cb8-5252-87a0-034685699301",
+    "name": "Kafka RabbitMQ Bridge",
+    "description": "No HTTP server or application HTTP routes are declared. This service bridges Kafka and RabbitMQ.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [],
+  "variable": []
+}

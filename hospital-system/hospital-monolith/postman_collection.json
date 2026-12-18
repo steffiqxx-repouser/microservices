@@ -1,0 +1,40 @@
+{
+  "info": {
+    "_postman_id": "d03785a5-8794-5133-92f2-df5e9306b435",
+    "name": "Hospital Monolith",
+    "description": "Requests are based on the HTTP routes declared by this project.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List patients",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns all patients.",
+        "url": "{{baseUrl}}/api/patients"
+      }
+    },
+    {
+      "name": "Get patient",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "description": "Returns one patient by ID.",
+        "url": "{{baseUrl}}/api/patients/{{patientId}}"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081",
+      "type": "string"
+    },
+    {
+      "key": "patientId",
+      "value": "1",
+      "type": "string"
+    }
+  ]
+}

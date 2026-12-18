@@ -49,6 +49,10 @@ From the chosen application's directory, use the Maven Wrapper:
 
 Configure database, Kafka, OpenSearch, and other service connections using that application's configuration files before starting it. The services are separate applications and may need to be started independently.
 
+## API examples
+
+Each Maven application directory contains a `postman_collection.json` that can be imported into Postman and a `curl-commands.cmd` with Windows Command Prompt one-liners. The examples use the configured server port where one is specified and otherwise use Spring Boot's default port, `8080`. Update sample IDs and payloads to match your local data. Event-driven services without HTTP routes have an empty collection and a note in the curl file.
+
 ## Repository layout
 
 ```text
