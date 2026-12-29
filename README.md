@@ -77,4 +77,5 @@ Each Maven application directory contains a `postman_collection.json` that can b
 
 - Build and run each service from its own directory; Maven Wrapper scripts are included in the projects.
 - Service ports, credentials, and infrastructure settings are defined in the corresponding application configuration and may need to be supplied locally.
+- The hospital-system's Spring MVC applications enable Java virtual threads for request workloads; structured concurrency is not used because the current request paths do not fan out to independent tasks.
 - No license is currently specified in the repository.
