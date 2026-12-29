@@ -5,6 +5,9 @@ server:
 spring:
   application:
     name: hospital-gateway
+  threads:
+    virtual:
+      enabled: true
 
   cloud:
     gateway:
