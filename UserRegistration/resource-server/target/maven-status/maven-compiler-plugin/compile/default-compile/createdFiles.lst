@@ -1,0 +1,3 @@
+com\example\userregistration\resource\UserController.class
+com\example\userregistration\resource\SecurityConfig.class
+com\example\userregistration\resource\ResourceServerApplication.class

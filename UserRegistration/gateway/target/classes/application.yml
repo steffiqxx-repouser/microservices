@@ -1,0 +1,35 @@
+server:
+  port: 8080
+  servlet:
+    session:
+      cookie:
+        name: GATEWAYSESSION
+
+spring:
+  application:
+    name: gateway
+  security:
+    oauth2:
+      client:
+        registration:
+          gateway-client:
+            provider: auth-server
+            client-id: gateway-client
+            client-secret: gateway-secret
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+            scope: openid,profile
+        provider:
+          auth-server:
+            issuer-uri: http://localhost:9000
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: resource-server
+              uri: http://localhost:8081
+              predicates:
+                - Path=/api/**
+              filters:
+                - TokenRelay=

@@ -1,0 +1,29 @@
+server:
+  port: 9000
+  servlet:
+    session:
+      cookie:
+        name: AUTHSESSION   # avoids clashing with the gateway cookie on localhost
+
+spring:
+  application:
+    name: authorization-server
+  security:
+    oauth2:
+      authorizationserver:
+        issuer: http://localhost:9000
+        client:
+          gateway-client:
+            registration:
+              client-id: gateway-client
+              client-secret: "{noop}gateway-secret"
+              client-authentication-methods:
+                - client_secret_basic
+              authorization-grant-types:
+                - authorization_code
+                - refresh_token
+              redirect-uris:
+                - http://localhost:8080/login/oauth2/code/gateway-client
+              scopes:
+                - openid
+                - profile
